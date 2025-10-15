@@ -1,0 +1,16 @@
+C:\Users\An\Documents\HK3_UIT\LTMangCBan_UIT\Code-NT106.Q14.2-Lab01_24520043\Lab01\Lab01-Bai07\bin\Debug\net8.0-windows\Lab01-Bai07.exe
+C:\Users\An\Documents\HK3_UIT\LTMangCBan_UIT\Code-NT106.Q14.2-Lab01_24520043\Lab01\Lab01-Bai07\bin\Debug\net8.0-windows\Lab01-Bai07.deps.json
+C:\Users\An\Documents\HK3_UIT\LTMangCBan_UIT\Code-NT106.Q14.2-Lab01_24520043\Lab01\Lab01-Bai07\bin\Debug\net8.0-windows\Lab01-Bai07.runtimeconfig.json
+C:\Users\An\Documents\HK3_UIT\LTMangCBan_UIT\Code-NT106.Q14.2-Lab01_24520043\Lab01\Lab01-Bai07\bin\Debug\net8.0-windows\Lab01-Bai07.dll
+C:\Users\An\Documents\HK3_UIT\LTMangCBan_UIT\Code-NT106.Q14.2-Lab01_24520043\Lab01\Lab01-Bai07\bin\Debug\net8.0-windows\Lab01-Bai07.pdb
+C:\Users\An\Documents\HK3_UIT\LTMangCBan_UIT\Code-NT106.Q14.2-Lab01_24520043\Lab01\Lab01-Bai07\obj\Debug\net8.0-windows\Lab01_Bai07.Bai06.resources
+C:\Users\An\Documents\HK3_UIT\LTMangCBan_UIT\Code-NT106.Q14.2-Lab01_24520043\Lab01\Lab01-Bai07\obj\Debug\net8.0-windows\Lab01-Bai07.csproj.GenerateResource.cache
+C:\Users\An\Documents\HK3_UIT\LTMangCBan_UIT\Code-NT106.Q14.2-Lab01_24520043\Lab01\Lab01-Bai07\obj\Debug\net8.0-windows\Lab01-Bai07.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\An\Documents\HK3_UIT\LTMangCBan_UIT\Code-NT106.Q14.2-Lab01_24520043\Lab01\Lab01-Bai07\obj\Debug\net8.0-windows\Lab01-Bai07.AssemblyInfoInputs.cache
+C:\Users\An\Documents\HK3_UIT\LTMangCBan_UIT\Code-NT106.Q14.2-Lab01_24520043\Lab01\Lab01-Bai07\obj\Debug\net8.0-windows\Lab01-Bai07.AssemblyInfo.cs
+C:\Users\An\Documents\HK3_UIT\LTMangCBan_UIT\Code-NT106.Q14.2-Lab01_24520043\Lab01\Lab01-Bai07\obj\Debug\net8.0-windows\Lab01-Bai07.csproj.CoreCompileInputs.cache
+C:\Users\An\Documents\HK3_UIT\LTMangCBan_UIT\Code-NT106.Q14.2-Lab01_24520043\Lab01\Lab01-Bai07\obj\Debug\net8.0-windows\Lab01-Bai07.dll
+C:\Users\An\Documents\HK3_UIT\LTMangCBan_UIT\Code-NT106.Q14.2-Lab01_24520043\Lab01\Lab01-Bai07\obj\Debug\net8.0-windows\refint\Lab01-Bai07.dll
+C:\Users\An\Documents\HK3_UIT\LTMangCBan_UIT\Code-NT106.Q14.2-Lab01_24520043\Lab01\Lab01-Bai07\obj\Debug\net8.0-windows\Lab01-Bai07.pdb
+C:\Users\An\Documents\HK3_UIT\LTMangCBan_UIT\Code-NT106.Q14.2-Lab01_24520043\Lab01\Lab01-Bai07\obj\Debug\net8.0-windows\Lab01-Bai07.genruntimeconfig.cache
+C:\Users\An\Documents\HK3_UIT\LTMangCBan_UIT\Code-NT106.Q14.2-Lab01_24520043\Lab01\Lab01-Bai07\obj\Debug\net8.0-windows\ref\Lab01-Bai07.dll

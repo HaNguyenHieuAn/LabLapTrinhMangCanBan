@@ -1,0 +1,151 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "BaiTap/1.0.0": {
+        "dependencies": {
+          "Lab01-Bai01": "1.0.0",
+          "Lab01-Bai02": "1.0.0",
+          "Lab01-Bai03": "1.0.0",
+          "Lab01-Bai04": "1.0.0",
+          "Lab01-Bai05": "1.0.0",
+          "Lab01-Bai06": "1.0.0",
+          "Lab01-Bai07": "1.0.0",
+          "Lab01-Bai08": "1.0.0",
+          "Lab01-Bai09": "1.0.0"
+        },
+        "runtime": {
+          "BaiTap.dll": {}
+        }
+      },
+      "Lab01-Bai01/1.0.0": {
+        "runtime": {
+          "Lab01-Bai01.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Lab01-Bai02/1.0.0": {
+        "runtime": {
+          "Lab01-Bai02.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Lab01-Bai03/1.0.0": {
+        "runtime": {
+          "Lab01-Bai03.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Lab01-Bai04/1.0.0": {
+        "runtime": {
+          "Lab01-Bai04.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Lab01-Bai05/1.0.0": {
+        "runtime": {
+          "Lab01-Bai05.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Lab01-Bai06/1.0.0": {
+        "runtime": {
+          "Lab01-Bai06.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Lab01-Bai07/1.0.0": {
+        "runtime": {
+          "Lab01-Bai07.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Lab01-Bai08/1.0.0": {
+        "runtime": {
+          "Lab01-Bai08.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Lab01-Bai09/1.0.0": {
+        "runtime": {
+          "Lab01-Bai09.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "BaiTap/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Lab01-Bai01/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Lab01-Bai02/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Lab01-Bai03/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Lab01-Bai04/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Lab01-Bai05/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Lab01-Bai06/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Lab01-Bai07/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Lab01-Bai08/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Lab01-Bai09/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,284 @@
+{
+  "version": 3,
+  "targets": {
+    "net8.0-windows7.0": {
+      "Lab01-Bai01/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/Lab01-Bai01.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Lab01-Bai01.dll": {}
+        },
+        "frameworkReferences": [
+          "Microsoft.WindowsDesktop.App.WindowsForms"
+        ]
+      },
+      "Lab01-Bai02/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/Lab01-Bai02.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Lab01-Bai02.dll": {}
+        },
+        "frameworkReferences": [
+          "Microsoft.WindowsDesktop.App.WindowsForms"
+        ]
+      },
+      "Lab01-Bai03/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/Lab01-Bai03.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Lab01-Bai03.dll": {}
+        },
+        "frameworkReferences": [
+          "Microsoft.WindowsDesktop.App.WindowsForms"
+        ]
+      },
+      "Lab01-Bai04/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/Lab01-Bai04.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Lab01-Bai04.dll": {}
+        },
+        "frameworkReferences": [
+          "Microsoft.WindowsDesktop.App.WindowsForms"
+        ]
+      },
+      "Lab01-Bai05/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/Lab01-Bai05.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Lab01-Bai05.dll": {}
+        },
+        "frameworkReferences": [
+          "Microsoft.WindowsDesktop.App.WindowsForms"
+        ]
+      },
+      "Lab01-Bai06/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/Lab01-Bai06.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Lab01-Bai06.dll": {}
+        },
+        "frameworkReferences": [
+          "Microsoft.WindowsDesktop.App.WindowsForms"
+        ]
+      },
+      "Lab01-Bai07/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/Lab01-Bai07.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Lab01-Bai07.dll": {}
+        },
+        "frameworkReferences": [
+          "Microsoft.WindowsDesktop.App.WindowsForms"
+        ]
+      },
+      "Lab01-Bai08/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/Lab01-Bai08.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Lab01-Bai08.dll": {}
+        },
+        "frameworkReferences": [
+          "Microsoft.WindowsDesktop.App.WindowsForms"
+        ]
+      },
+      "Lab01-Bai09/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/Lab01-Bai09.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Lab01-Bai09.dll": {}
+        },
+        "frameworkReferences": [
+          "Microsoft.WindowsDesktop.App.WindowsForms"
+        ]
+      }
+    }
+  },
+  "libraries": {
+    "Lab01-Bai01/1.0.0": {
+      "type": "project",
+      "path": "../Lab01-Bai01/Lab01-Bai01.csproj",
+      "msbuildProject": "../Lab01-Bai01/Lab01-Bai01.csproj"
+    },
+    "Lab01-Bai02/1.0.0": {
+      "type": "project",
+      "path": "../Lab01-Bai02/Lab01-Bai02.csproj",
+      "msbuildProject": "../Lab01-Bai02/Lab01-Bai02.csproj"
+    },
+    "Lab01-Bai03/1.0.0": {
+      "type": "project",
+      "path": "../Lab01-Bai03/Lab01-Bai03.csproj",
+      "msbuildProject": "../Lab01-Bai03/Lab01-Bai03.csproj"
+    },
+    "Lab01-Bai04/1.0.0": {
+      "type": "project",
+      "path": "../Lab01-Bai04/Lab01-Bai04.csproj",
+      "msbuildProject": "../Lab01-Bai04/Lab01-Bai04.csproj"
+    },
+    "Lab01-Bai05/1.0.0": {
+      "type": "project",
+      "path": "../Lab01-Bai05/Lab01-Bai05.csproj",
+      "msbuildProject": "../Lab01-Bai05/Lab01-Bai05.csproj"
+    },
+    "Lab01-Bai06/1.0.0": {
+      "type": "project",
+      "path": "../Lab01-Bai06/Lab01-Bai06.csproj",
+      "msbuildProject": "../Lab01-Bai06/Lab01-Bai06.csproj"
+    },
+    "Lab01-Bai07/1.0.0": {
+      "type": "project",
+      "path": "../Lab01-Bai07/Lab01-Bai07.csproj",
+      "msbuildProject": "../Lab01-Bai07/Lab01-Bai07.csproj"
+    },
+    "Lab01-Bai08/1.0.0": {
+      "type": "project",
+      "path": "../Lab01-Bai08/Lab01-Bai08.csproj",
+      "msbuildProject": "../Lab01-Bai08/Lab01-Bai08.csproj"
+    },
+    "Lab01-Bai09/1.0.0": {
+      "type": "project",
+      "path": "../Lab01-Bai09/Lab01-Bai09.csproj",
+      "msbuildProject": "../Lab01-Bai09/Lab01-Bai09.csproj"
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net8.0-windows7.0": [
+      "Lab01-Bai01 >= 1.0.0",
+      "Lab01-Bai02 >= 1.0.0",
+      "Lab01-Bai03 >= 1.0.0",
+      "Lab01-Bai04 >= 1.0.0",
+      "Lab01-Bai05 >= 1.0.0",
+      "Lab01-Bai06 >= 1.0.0",
+      "Lab01-Bai07 >= 1.0.0",
+      "Lab01-Bai08 >= 1.0.0",
+      "Lab01-Bai09 >= 1.0.0"
+    ]
+  },
+  "packageFolders": {
+    "C:\\Users\\An\\.nuget\\packages\\": {},
+    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "C:\\Users\\An\\Documents\\HK3_UIT\\LabMangCBan_UIT\\LabLapTrinhMangCanBan\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\BaiTap\\BaiTap.csproj",
+      "projectName": "BaiTap",
+      "projectPath": "C:\\Users\\An\\Documents\\HK3_UIT\\LabMangCBan_UIT\\LabLapTrinhMangCanBan\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\BaiTap\\BaiTap.csproj",
+      "packagesPath": "C:\\Users\\An\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\An\\Documents\\HK3_UIT\\LabMangCBan_UIT\\LabLapTrinhMangCanBan\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\BaiTap\\obj\\",
+      "projectStyle": "PackageReference",
+      "fallbackFolders": [
+        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+      ],
+      "configFilePaths": [
+        "C:\\Users\\An\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+      ],
+      "originalTargetFrameworks": [
+        "net8.0-windows"
+      ],
+      "sources": {
+        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net8.0-windows7.0": {
+          "targetAlias": "net8.0-windows",
+          "projectReferences": {
+            "C:\\Users\\An\\Documents\\HK3_UIT\\LabMangCBan_UIT\\LabLapTrinhMangCanBan\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\Lab01-Bai01\\Lab01-Bai01.csproj": {
+              "projectPath": "C:\\Users\\An\\Documents\\HK3_UIT\\LabMangCBan_UIT\\LabLapTrinhMangCanBan\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\Lab01-Bai01\\Lab01-Bai01.csproj"
+            },
+            "C:\\Users\\An\\Documents\\HK3_UIT\\LabMangCBan_UIT\\LabLapTrinhMangCanBan\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\Lab01-Bai02\\Lab01-Bai02.csproj": {
+              "projectPath": "C:\\Users\\An\\Documents\\HK3_UIT\\LabMangCBan_UIT\\LabLapTrinhMangCanBan\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\Lab01-Bai02\\Lab01-Bai02.csproj"
+            },
+            "C:\\Users\\An\\Documents\\HK3_UIT\\LabMangCBan_UIT\\LabLapTrinhMangCanBan\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\Lab01-Bai03\\Lab01-Bai03.csproj": {
+              "projectPath": "C:\\Users\\An\\Documents\\HK3_UIT\\LabMangCBan_UIT\\LabLapTrinhMangCanBan\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\Lab01-Bai03\\Lab01-Bai03.csproj"
+            },
+            "C:\\Users\\An\\Documents\\HK3_UIT\\LabMangCBan_UIT\\LabLapTrinhMangCanBan\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\Lab01-Bai04\\Lab01-Bai04.csproj": {
+              "projectPath": "C:\\Users\\An\\Documents\\HK3_UIT\\LabMangCBan_UIT\\LabLapTrinhMangCanBan\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\Lab01-Bai04\\Lab01-Bai04.csproj"
+            },
+            "C:\\Users\\An\\Documents\\HK3_UIT\\LabMangCBan_UIT\\LabLapTrinhMangCanBan\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\Lab01-Bai05\\Lab01-Bai05.csproj": {
+              "projectPath": "C:\\Users\\An\\Documents\\HK3_UIT\\LabMangCBan_UIT\\LabLapTrinhMangCanBan\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\Lab01-Bai05\\Lab01-Bai05.csproj"
+            },
+            "C:\\Users\\An\\Documents\\HK3_UIT\\LabMangCBan_UIT\\LabLapTrinhMangCanBan\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\Lab01-Bai06\\Lab01-Bai06.csproj": {
+              "projectPath": "C:\\Users\\An\\Documents\\HK3_UIT\\LabMangCBan_UIT\\LabLapTrinhMangCanBan\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\Lab01-Bai06\\Lab01-Bai06.csproj"
+            },
+            "C:\\Users\\An\\Documents\\HK3_UIT\\LabMangCBan_UIT\\LabLapTrinhMangCanBan\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\Lab01-Bai07\\Lab01-Bai07.csproj": {
+              "projectPath": "C:\\Users\\An\\Documents\\HK3_UIT\\LabMangCBan_UIT\\LabLapTrinhMangCanBan\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\Lab01-Bai07\\Lab01-Bai07.csproj"
+            },
+            "C:\\Users\\An\\Documents\\HK3_UIT\\LabMangCBan_UIT\\LabLapTrinhMangCanBan\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\Lab01-Bai08\\Lab01-Bai08.csproj": {
+              "projectPath": "C:\\Users\\An\\Documents\\HK3_UIT\\LabMangCBan_UIT\\LabLapTrinhMangCanBan\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\Lab01-Bai08\\Lab01-Bai08.csproj"
+            },
+            "C:\\Users\\An\\Documents\\HK3_UIT\\LabMangCBan_UIT\\LabLapTrinhMangCanBan\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\Lab01-Bai09\\Lab01-Bai09.csproj": {
+              "projectPath": "C:\\Users\\An\\Documents\\HK3_UIT\\LabMangCBan_UIT\\LabLapTrinhMangCanBan\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\Lab01-Bai09\\Lab01-Bai09.csproj"
+            }
+          }
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      },
+      "SdkAnalysisLevel": "9.0.300"
+    },
+    "frameworks": {
+      "net8.0-windows7.0": {
+        "targetAlias": "net8.0-windows",
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "frameworkReferences": {
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          },
+          "Microsoft.WindowsDesktop.App.WindowsForms": {
+            "privateAssets": "none"
+          }
+        },
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}
