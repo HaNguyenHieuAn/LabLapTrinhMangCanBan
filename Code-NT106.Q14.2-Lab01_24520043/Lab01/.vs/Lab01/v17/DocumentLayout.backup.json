@@ -1,49 +1,49 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\An\\Documents\\HK3_UIT\\LTMangCBan_UIT\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\",
+  "WorkspaceRootPath": "C:\\Users\\An\\Documents\\HK3_UIT\\LabMangCBan_UIT\\LabLapTrinhMangCanBan\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{9E3CBB96-8C40-44FD-B4C8-941E677CD4AA}|BaiTap\\BaiTap.csproj|C:\\Users\\An\\Documents\\HK3_UIT\\LTMangCBan_UIT\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\baitap\\baitap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{9E3CBB96-8C40-44FD-B4C8-941E677CD4AA}|BaiTap\\BaiTap.csproj|solutionrelative:baitap\\baitap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9E3CBB96-8C40-44FD-B4C8-941E677CD4AA}|BaiTap\\BaiTap.csproj|c:\\users\\an\\documents\\hk3_uit\\ltmangcban_uit\\code-nt106.q14.2-lab01_24520043\\lab01\\baitap\\baitap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{9E3CBB96-8C40-44FD-B4C8-941E677CD4AA}|BaiTap\\BaiTap.csproj|c:\\users\\an\\documents\\hk3_uit\\labmangcban_uit\\lablaptrinhmangcanban\\code-nt106.q14.2-lab01_24520043\\lab01\\baitap\\baitap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{9E3CBB96-8C40-44FD-B4C8-941E677CD4AA}|BaiTap\\BaiTap.csproj|solutionrelative:baitap\\baitap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F34D373E-5959-4645-83AB-2917AF51E0D2}|Lab01-Bai01\\Lab01-Bai01.csproj|c:\\users\\an\\documents\\hk3_uit\\ltmangcban_uit\\code-nt106.q14.2-lab01_24520043\\lab01\\lab01-bai01\\bai01.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{F34D373E-5959-4645-83AB-2917AF51E0D2}|Lab01-Bai01\\Lab01-Bai01.csproj|C:\\Users\\An\\Documents\\HK3_UIT\\LabMangCBan_UIT\\LabLapTrinhMangCanBan\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\lab01-bai01\\bai01.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{F34D373E-5959-4645-83AB-2917AF51E0D2}|Lab01-Bai01\\Lab01-Bai01.csproj|solutionrelative:lab01-bai01\\bai01.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9D0B55DF-FFC0-43BA-A6CB-74E1A084D448}|Lab01-Bai03\\Lab01-Bai03.csproj|C:\\Users\\An\\Documents\\HK3_UIT\\LTMangCBan_UIT\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\lab01-bai03\\bai03.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{9E3CBB96-8C40-44FD-B4C8-941E677CD4AA}|BaiTap\\BaiTap.csproj|c:\\users\\an\\documents\\hk3_uit\\labmangcban_uit\\lablaptrinhmangcanban\\code-nt106.q14.2-lab01_24520043\\lab01\\baitap\\baitap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9E3CBB96-8C40-44FD-B4C8-941E677CD4AA}|BaiTap\\BaiTap.csproj|solutionrelative:baitap\\baitap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D0B55DF-FFC0-43BA-A6CB-74E1A084D448}|Lab01-Bai03\\Lab01-Bai03.csproj|C:\\Users\\An\\Documents\\HK3_UIT\\LabMangCBan_UIT\\LabLapTrinhMangCanBan\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\lab01-bai03\\bai03.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{9D0B55DF-FFC0-43BA-A6CB-74E1A084D448}|Lab01-Bai03\\Lab01-Bai03.csproj|solutionrelative:lab01-bai03\\bai03.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{26CA7572-933B-4709-86A6-C7D414FBA34D}|Lab01-Bai04\\Lab01-Bai04.csproj|C:\\Users\\An\\Documents\\HK3_UIT\\LTMangCBan_UIT\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\lab01-bai04\\bai03.1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{26CA7572-933B-4709-86A6-C7D414FBA34D}|Lab01-Bai04\\Lab01-Bai04.csproj|C:\\Users\\An\\Documents\\HK3_UIT\\LabMangCBan_UIT\\LabLapTrinhMangCanBan\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\lab01-bai04\\bai03.1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{26CA7572-933B-4709-86A6-C7D414FBA34D}|Lab01-Bai04\\Lab01-Bai04.csproj|solutionrelative:lab01-bai04\\bai03.1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AD8959B0-ABC1-4C27-B835-95F8663BFC24}|Lab01-Bai09\\Lab01-Bai09.csproj|C:\\Users\\An\\Documents\\HK3_UIT\\LTMangCBan_UIT\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\lab01-bai09\\bai08.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{AD8959B0-ABC1-4C27-B835-95F8663BFC24}|Lab01-Bai09\\Lab01-Bai09.csproj|C:\\Users\\An\\Documents\\HK3_UIT\\LabMangCBan_UIT\\LabLapTrinhMangCanBan\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\lab01-bai09\\bai08.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{AD8959B0-ABC1-4C27-B835-95F8663BFC24}|Lab01-Bai09\\Lab01-Bai09.csproj|solutionrelative:lab01-bai09\\bai08.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EBBE2710-0844-4775-BD71-707EA50CA515}|Lab01-Bai08\\Lab01-Bai08.csproj|C:\\Users\\An\\Documents\\HK3_UIT\\LTMangCBan_UIT\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\lab01-bai08\\bai07.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{EBBE2710-0844-4775-BD71-707EA50CA515}|Lab01-Bai08\\Lab01-Bai08.csproj|C:\\Users\\An\\Documents\\HK3_UIT\\LabMangCBan_UIT\\LabLapTrinhMangCanBan\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\lab01-bai08\\bai07.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{EBBE2710-0844-4775-BD71-707EA50CA515}|Lab01-Bai08\\Lab01-Bai08.csproj|solutionrelative:lab01-bai08\\bai07.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{65B75509-F089-4A49-B660-2C877FCA9B24}|Lab01-Bai07\\Lab01-Bai07.csproj|C:\\Users\\An\\Documents\\HK3_UIT\\LTMangCBan_UIT\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\lab01-bai07\\bai06.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{65B75509-F089-4A49-B660-2C877FCA9B24}|Lab01-Bai07\\Lab01-Bai07.csproj|C:\\Users\\An\\Documents\\HK3_UIT\\LabMangCBan_UIT\\LabLapTrinhMangCanBan\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\lab01-bai07\\bai06.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{65B75509-F089-4A49-B660-2C877FCA9B24}|Lab01-Bai07\\Lab01-Bai07.csproj|solutionrelative:lab01-bai07\\bai06.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{CC17C71F-1234-41EF-AF5F-DBFBC080B3FF}|Lab01-Bai06\\Lab01-Bai06.csproj|C:\\Users\\An\\Documents\\HK3_UIT\\LTMangCBan_UIT\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\lab01-bai06\\bai05.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{CC17C71F-1234-41EF-AF5F-DBFBC080B3FF}|Lab01-Bai06\\Lab01-Bai06.csproj|C:\\Users\\An\\Documents\\HK3_UIT\\LabMangCBan_UIT\\LabLapTrinhMangCanBan\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\lab01-bai06\\bai05.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{CC17C71F-1234-41EF-AF5F-DBFBC080B3FF}|Lab01-Bai06\\Lab01-Bai06.csproj|solutionrelative:lab01-bai06\\bai05.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2AF10305-B287-44DA-9FDC-CDD5FE8828CA}|Lab01-Bai05\\Lab01-Bai05.csproj|C:\\Users\\An\\Documents\\HK3_UIT\\LTMangCBan_UIT\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\lab01-bai05\\bai04.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{2AF10305-B287-44DA-9FDC-CDD5FE8828CA}|Lab01-Bai05\\Lab01-Bai05.csproj|C:\\Users\\An\\Documents\\HK3_UIT\\LabMangCBan_UIT\\LabLapTrinhMangCanBan\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\lab01-bai05\\bai04.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{2AF10305-B287-44DA-9FDC-CDD5FE8828CA}|Lab01-Bai05\\Lab01-Bai05.csproj|solutionrelative:lab01-bai05\\bai04.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C90E16FC-58C4-48FA-BE88-08ADF390B2C4}|Lab01-Bai02\\Lab01-Bai02.csproj|C:\\Users\\An\\Documents\\HK3_UIT\\LTMangCBan_UIT\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\lab01-bai02\\bai02.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{C90E16FC-58C4-48FA-BE88-08ADF390B2C4}|Lab01-Bai02\\Lab01-Bai02.csproj|C:\\Users\\An\\Documents\\HK3_UIT\\LabMangCBan_UIT\\LabLapTrinhMangCanBan\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\lab01-bai02\\bai02.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{C90E16FC-58C4-48FA-BE88-08ADF390B2C4}|Lab01-Bai02\\Lab01-Bai02.csproj|solutionrelative:lab01-bai02\\bai02.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
@@ -54,8 +54,12 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 3,
           "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
@@ -65,16 +69,12 @@
               "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
             },
             {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
-            },
-            {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "BaiTap.cs",
-              "DocumentMoniker": "C:\\Users\\An\\Documents\\HK3_UIT\\LTMangCBan_UIT\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\BaiTap\\BaiTap.cs",
+              "DocumentMoniker": "C:\\Users\\An\\Documents\\HK3_UIT\\LabMangCBan_UIT\\LabLapTrinhMangCanBan\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\BaiTap\\BaiTap.cs",
               "RelativeDocumentMoniker": "BaiTap\\BaiTap.cs",
-              "ToolTip": "C:\\Users\\An\\Documents\\HK3_UIT\\LTMangCBan_UIT\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\BaiTap\\BaiTap.cs",
+              "ToolTip": "C:\\Users\\An\\Documents\\HK3_UIT\\LabMangCBan_UIT\\LabLapTrinhMangCanBan\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\BaiTap\\BaiTap.cs",
               "RelativeToolTip": "BaiTap\\BaiTap.cs",
               "ViewState": "AgIAAAoAAAAAAAAAAAAmwB8AAAAmAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -83,11 +83,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "BaiTap.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\An\\Documents\\HK3_UIT\\LTMangCBan_UIT\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\BaiTap\\BaiTap.cs",
+              "DocumentMoniker": "C:\\Users\\An\\Documents\\HK3_UIT\\LabMangCBan_UIT\\LabLapTrinhMangCanBan\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\BaiTap\\BaiTap.cs",
               "RelativeDocumentMoniker": "BaiTap\\BaiTap.cs",
-              "ToolTip": "C:\\Users\\An\\Documents\\HK3_UIT\\LTMangCBan_UIT\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\BaiTap\\BaiTap.cs [Design]",
+              "ToolTip": "C:\\Users\\An\\Documents\\HK3_UIT\\LabMangCBan_UIT\\LabLapTrinhMangCanBan\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\BaiTap\\BaiTap.cs [Design]",
               "RelativeToolTip": "BaiTap\\BaiTap.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-15T12:46:14.053Z",
@@ -95,11 +95,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "Bai01.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\An\\Documents\\HK3_UIT\\LTMangCBan_UIT\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\Lab01-Bai01\\Bai01.cs",
+              "DocumentMoniker": "C:\\Users\\An\\Documents\\HK3_UIT\\LabMangCBan_UIT\\LabLapTrinhMangCanBan\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\Lab01-Bai01\\Bai01.cs",
               "RelativeDocumentMoniker": "Lab01-Bai01\\Bai01.cs",
-              "ToolTip": "C:\\Users\\An\\Documents\\HK3_UIT\\LTMangCBan_UIT\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\Lab01-Bai01\\Bai01.cs [Design]",
+              "ToolTip": "C:\\Users\\An\\Documents\\HK3_UIT\\LabMangCBan_UIT\\LabLapTrinhMangCanBan\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\Lab01-Bai01\\Bai01.cs [Design]",
               "RelativeToolTip": "Lab01-Bai01\\Bai01.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-15T14:10:54.26Z",
@@ -109,22 +109,21 @@
               "$type": "Document",
               "DocumentIndex": 5,
               "Title": "Bai08.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\An\\Documents\\HK3_UIT\\LTMangCBan_UIT\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\Lab01-Bai09\\Bai08.cs",
+              "DocumentMoniker": "C:\\Users\\An\\Documents\\HK3_UIT\\LabMangCBan_UIT\\LabLapTrinhMangCanBan\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\Lab01-Bai09\\Bai08.cs",
               "RelativeDocumentMoniker": "Lab01-Bai09\\Bai08.cs",
               "ToolTip": "C:\\Users\\An\\Documents\\HK3_UIT\\LTMangCBan_UIT\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\Lab01-Bai09\\Bai08.cs [Design]",
-              "RelativeToolTip": "Lab01-Bai09\\Bai08.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\LTMangCBan_UIT\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\Lab01-Bai09\\Bai08.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-13T03:06:18.408Z",
-              "EditorCaption": " [Design]"
+              "WhenOpened": "2025-10-13T03:06:18.408Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 6,
               "Title": "Bai07.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\An\\Documents\\HK3_UIT\\LTMangCBan_UIT\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\Lab01-Bai08\\Bai07.cs",
+              "DocumentMoniker": "C:\\Users\\An\\Documents\\HK3_UIT\\LabMangCBan_UIT\\LabLapTrinhMangCanBan\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\Lab01-Bai08\\Bai07.cs",
               "RelativeDocumentMoniker": "Lab01-Bai08\\Bai07.cs",
               "ToolTip": "C:\\Users\\An\\Documents\\HK3_UIT\\LTMangCBan_UIT\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\Lab01-Bai08\\Bai07.cs [Design]",
-              "RelativeToolTip": "Lab01-Bai08\\Bai07.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\LTMangCBan_UIT\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\Lab01-Bai08\\Bai07.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-15T11:22:32.532Z"
             },
@@ -132,10 +131,10 @@
               "$type": "Document",
               "DocumentIndex": 7,
               "Title": "Bai06.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\An\\Documents\\HK3_UIT\\LTMangCBan_UIT\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\Lab01-Bai07\\Bai06.cs",
+              "DocumentMoniker": "C:\\Users\\An\\Documents\\HK3_UIT\\LabMangCBan_UIT\\LabLapTrinhMangCanBan\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\Lab01-Bai07\\Bai06.cs",
               "RelativeDocumentMoniker": "Lab01-Bai07\\Bai06.cs",
               "ToolTip": "C:\\Users\\An\\Documents\\HK3_UIT\\LTMangCBan_UIT\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\Lab01-Bai07\\Bai06.cs [Design]",
-              "RelativeToolTip": "Lab01-Bai07\\Bai06.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\LTMangCBan_UIT\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\Lab01-Bai07\\Bai06.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-15T11:13:40.039Z"
             },
@@ -143,10 +142,10 @@
               "$type": "Document",
               "DocumentIndex": 8,
               "Title": "Bai05.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\An\\Documents\\HK3_UIT\\LTMangCBan_UIT\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\Lab01-Bai06\\Bai05.cs",
+              "DocumentMoniker": "C:\\Users\\An\\Documents\\HK3_UIT\\LabMangCBan_UIT\\LabLapTrinhMangCanBan\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\Lab01-Bai06\\Bai05.cs",
               "RelativeDocumentMoniker": "Lab01-Bai06\\Bai05.cs",
               "ToolTip": "C:\\Users\\An\\Documents\\HK3_UIT\\LTMangCBan_UIT\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\Lab01-Bai06\\Bai05.cs [Design]",
-              "RelativeToolTip": "Lab01-Bai06\\Bai05.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\LTMangCBan_UIT\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\Lab01-Bai06\\Bai05.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-15T10:35:18.507Z"
             },
@@ -154,34 +153,32 @@
               "$type": "Document",
               "DocumentIndex": 4,
               "Title": "Bai03.1.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\An\\Documents\\HK3_UIT\\LTMangCBan_UIT\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\Lab01-Bai04\\Bai03.1.cs",
+              "DocumentMoniker": "C:\\Users\\An\\Documents\\HK3_UIT\\LabMangCBan_UIT\\LabLapTrinhMangCanBan\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\Lab01-Bai04\\Bai03.1.cs",
               "RelativeDocumentMoniker": "Lab01-Bai04\\Bai03.1.cs",
               "ToolTip": "C:\\Users\\An\\Documents\\HK3_UIT\\LTMangCBan_UIT\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\Lab01-Bai04\\Bai03.1.cs [Design]",
-              "RelativeToolTip": "Lab01-Bai04\\Bai03.1.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\LTMangCBan_UIT\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\Lab01-Bai04\\Bai03.1.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-13T02:59:49.453Z",
-              "EditorCaption": " [Design]"
+              "WhenOpened": "2025-10-13T02:59:49.453Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
               "Title": "Bai03.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\An\\Documents\\HK3_UIT\\LTMangCBan_UIT\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\Lab01-Bai03\\Bai03.cs",
+              "DocumentMoniker": "C:\\Users\\An\\Documents\\HK3_UIT\\LabMangCBan_UIT\\LabLapTrinhMangCanBan\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\Lab01-Bai03\\Bai03.cs",
               "RelativeDocumentMoniker": "Lab01-Bai03\\Bai03.cs",
               "ToolTip": "C:\\Users\\An\\Documents\\HK3_UIT\\LTMangCBan_UIT\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\Lab01-Bai03\\Bai03.cs [Design]",
-              "RelativeToolTip": "Lab01-Bai03\\Bai03.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\LTMangCBan_UIT\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\Lab01-Bai03\\Bai03.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-13T02:49:12.139Z",
-              "EditorCaption": " [Design]"
+              "WhenOpened": "2025-10-13T02:49:12.139Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 9,
               "Title": "Bai04.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\An\\Documents\\HK3_UIT\\LTMangCBan_UIT\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\Lab01-Bai05\\Bai04.cs",
+              "DocumentMoniker": "C:\\Users\\An\\Documents\\HK3_UIT\\LabMangCBan_UIT\\LabLapTrinhMangCanBan\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\Lab01-Bai05\\Bai04.cs",
               "RelativeDocumentMoniker": "Lab01-Bai05\\Bai04.cs",
               "ToolTip": "C:\\Users\\An\\Documents\\HK3_UIT\\LTMangCBan_UIT\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\Lab01-Bai05\\Bai04.cs [Design]",
-              "RelativeToolTip": "Lab01-Bai05\\Bai04.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\LTMangCBan_UIT\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\Lab01-Bai05\\Bai04.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-15T08:45:08.749Z"
             },
@@ -189,10 +186,10 @@
               "$type": "Document",
               "DocumentIndex": 10,
               "Title": "Bai02.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\An\\Documents\\HK3_UIT\\LTMangCBan_UIT\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\Lab01-Bai02\\Bai02.cs",
+              "DocumentMoniker": "C:\\Users\\An\\Documents\\HK3_UIT\\LabMangCBan_UIT\\LabLapTrinhMangCanBan\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\Lab01-Bai02\\Bai02.cs",
               "RelativeDocumentMoniker": "Lab01-Bai02\\Bai02.cs",
               "ToolTip": "C:\\Users\\An\\Documents\\HK3_UIT\\LTMangCBan_UIT\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\Lab01-Bai02\\Bai02.cs [Design]",
-              "RelativeToolTip": "Lab01-Bai02\\Bai02.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\LTMangCBan_UIT\\Code-NT106.Q14.2-Lab01_24520043\\Lab01\\Lab01-Bai02\\Bai02.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-13T01:50:30.541Z"
             }

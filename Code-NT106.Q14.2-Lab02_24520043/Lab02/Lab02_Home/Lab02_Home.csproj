@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Lab02_Bai01\Lab02_Bai01.csproj" />
+    <ProjectReference Include="..\Lab02_Bai02\Lab02_Bai02.csproj" />
+    <ProjectReference Include="..\Lab02_Bai03\Lab02_Bai03.csproj" />
+    <ProjectReference Include="..\Lab02_Bai05\Lab02_Bai05.csproj" />
+    <ProjectReference Include="..\Lab02_Bai07\Lab02_Bai07.csproj" />
+    <ProjectReference Include="..\Lab02_Bai4\Lab02_Bai4.csproj" />
+    <ProjectReference Include="..\Lab02_Bai6\Lab02_Bai6.csproj" />
+  </ItemGroup>
+
+</Project>

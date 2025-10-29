@@ -1,0 +1,17 @@
+C:\Users\An\Documents\HK3_UIT\LabMangCBan_UIT\LabLapTrinhMangCanBan\Code-NT106.Q14.2-Lab02_24520043\Lab02\Lab02_Bai4\bin\Debug\net8.0-windows\Lab02_Bai4.exe
+C:\Users\An\Documents\HK3_UIT\LabMangCBan_UIT\LabLapTrinhMangCanBan\Code-NT106.Q14.2-Lab02_24520043\Lab02\Lab02_Bai4\bin\Debug\net8.0-windows\Lab02_Bai4.deps.json
+C:\Users\An\Documents\HK3_UIT\LabMangCBan_UIT\LabLapTrinhMangCanBan\Code-NT106.Q14.2-Lab02_24520043\Lab02\Lab02_Bai4\bin\Debug\net8.0-windows\Lab02_Bai4.runtimeconfig.json
+C:\Users\An\Documents\HK3_UIT\LabMangCBan_UIT\LabLapTrinhMangCanBan\Code-NT106.Q14.2-Lab02_24520043\Lab02\Lab02_Bai4\bin\Debug\net8.0-windows\Lab02_Bai4.dll
+C:\Users\An\Documents\HK3_UIT\LabMangCBan_UIT\LabLapTrinhMangCanBan\Code-NT106.Q14.2-Lab02_24520043\Lab02\Lab02_Bai4\bin\Debug\net8.0-windows\Lab02_Bai4.pdb
+C:\Users\An\Documents\HK3_UIT\LabMangCBan_UIT\LabLapTrinhMangCanBan\Code-NT106.Q14.2-Lab02_24520043\Lab02\Lab02_Bai4\obj\Debug\net8.0-windows\Lab02_Bai4.Bai04.resources
+C:\Users\An\Documents\HK3_UIT\LabMangCBan_UIT\LabLapTrinhMangCanBan\Code-NT106.Q14.2-Lab02_24520043\Lab02\Lab02_Bai4\obj\Debug\net8.0-windows\Lab02_Bai4.csproj.GenerateResource.cache
+C:\Users\An\Documents\HK3_UIT\LabMangCBan_UIT\LabLapTrinhMangCanBan\Code-NT106.Q14.2-Lab02_24520043\Lab02\Lab02_Bai4\obj\Debug\net8.0-windows\Lab02_Bai4.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\An\Documents\HK3_UIT\LabMangCBan_UIT\LabLapTrinhMangCanBan\Code-NT106.Q14.2-Lab02_24520043\Lab02\Lab02_Bai4\obj\Debug\net8.0-windows\Lab02_Bai4.AssemblyInfoInputs.cache
+C:\Users\An\Documents\HK3_UIT\LabMangCBan_UIT\LabLapTrinhMangCanBan\Code-NT106.Q14.2-Lab02_24520043\Lab02\Lab02_Bai4\obj\Debug\net8.0-windows\Lab02_Bai4.AssemblyInfo.cs
+C:\Users\An\Documents\HK3_UIT\LabMangCBan_UIT\LabLapTrinhMangCanBan\Code-NT106.Q14.2-Lab02_24520043\Lab02\Lab02_Bai4\obj\Debug\net8.0-windows\Lab02_Bai4.csproj.CoreCompileInputs.cache
+C:\Users\An\Documents\HK3_UIT\LabMangCBan_UIT\LabLapTrinhMangCanBan\Code-NT106.Q14.2-Lab02_24520043\Lab02\Lab02_Bai4\obj\Debug\net8.0-windows\Lab02_Bai4.sourcelink.json
+C:\Users\An\Documents\HK3_UIT\LabMangCBan_UIT\LabLapTrinhMangCanBan\Code-NT106.Q14.2-Lab02_24520043\Lab02\Lab02_Bai4\obj\Debug\net8.0-windows\Lab02_Bai4.dll
+C:\Users\An\Documents\HK3_UIT\LabMangCBan_UIT\LabLapTrinhMangCanBan\Code-NT106.Q14.2-Lab02_24520043\Lab02\Lab02_Bai4\obj\Debug\net8.0-windows\refint\Lab02_Bai4.dll
+C:\Users\An\Documents\HK3_UIT\LabMangCBan_UIT\LabLapTrinhMangCanBan\Code-NT106.Q14.2-Lab02_24520043\Lab02\Lab02_Bai4\obj\Debug\net8.0-windows\Lab02_Bai4.pdb
+C:\Users\An\Documents\HK3_UIT\LabMangCBan_UIT\LabLapTrinhMangCanBan\Code-NT106.Q14.2-Lab02_24520043\Lab02\Lab02_Bai4\obj\Debug\net8.0-windows\Lab02_Bai4.genruntimeconfig.cache
+C:\Users\An\Documents\HK3_UIT\LabMangCBan_UIT\LabLapTrinhMangCanBan\Code-NT106.Q14.2-Lab02_24520043\Lab02\Lab02_Bai4\obj\Debug\net8.0-windows\ref\Lab02_Bai4.dll

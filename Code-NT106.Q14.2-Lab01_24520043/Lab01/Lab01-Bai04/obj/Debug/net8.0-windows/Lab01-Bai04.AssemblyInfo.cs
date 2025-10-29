@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Lab01-Bai04")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ce241dca3b724c20cfd7c0844bfd2d8fc35b846b")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+19d6ff10030db0b67f253a09282f9255d4f4be46")]
 [assembly: System.Reflection.AssemblyProductAttribute("Lab01-Bai04")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Lab01-Bai04")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

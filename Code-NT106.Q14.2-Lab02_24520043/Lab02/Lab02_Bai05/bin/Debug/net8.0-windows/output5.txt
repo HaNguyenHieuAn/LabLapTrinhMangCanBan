@@ -1,0 +1,15 @@
+===== Box Office Report =====
+Generated at: 2025-10-27 01:35:40
+
+Mưa đỏ
+Sold: 800
+Remain: 200
+Sell-through: 80 %
+Revenue: 80,000,000
+Rank: 1
+
+===== Summary =====
+Total films: 1
+Total sold: 800
+Total remaining: 200
+Total revenue: 80,000,000
